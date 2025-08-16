@@ -1,0 +1,458 @@
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+    font-family: "Inter", sans-serif;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+:root {
+  --brown-color: #935A36;
+  --b-color-2: #B69580
+}
+/* =============================== container ==================================  */
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 768px){
+  .container {
+    width: 750px;
+  }
+}
+@media (min-width: 992px){
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px){
+  .container {
+    width: 1170px;
+  }
+}
+/* =============================== container ==================================  */
+
+/* ====================================== Start Header =============================== */
+header {
+  background-color: #FFFFFF;
+  padding: 25px 0px;
+  position: relative;
+  z-index: 2222;
+}
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .container .logo {
+  width: 113.72px;
+}
+@media (max-width: 767px) {
+  header .container .logo {
+    width: 70px;
+  }
+}
+header .container nav .links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+header .container nav .links li a {
+  color: #000000;
+  font-size: 18px;
+  transition: 0.3s;
+}
+header .container nav .links li a:hover {
+  color: var(--brown-color);
+  font-weight: bold;
+}
+header .container nav .links .text-bold  {
+  font-weight: bold;
+}
+header .container nav .links .active {
+  color: var(--brown-color);
+  font-weight: bold;
+}
+header .container .icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+header .container .icons .icon img {
+  width: 30px;
+}
+/* ====================================== End Header =============================== */
+
+/* ====================================== Start Landing =============================== */
+.landing {
+  background-color: var(--b-color-2);
+  height: calc(100vh - 84px);
+  overflow: hidden;
+}
+.landing .container {
+  display: flex;
+  /* align-items: center; */
+  justify-content: space-between;
+}
+.landing .container .text-info {
+  margin-top: 100px;
+}
+.landing .container .text-info h1 {
+  font-weight: normal;
+  font-size: 80px;
+  color: #FFFFFF;
+  margin: 0;
+}
+.landing .container .text-info h1 span {
+  font-weight: 600;
+}
+.landing .container .text-info p {
+  color: #FFFFFF;
+  margin-top: 40px;
+  line-height: 1.7;
+  font-size: 32px;
+  font-weight: normal;
+}
+.landing .container .text-info button {
+  margin-top: 70px;
+  border: none;
+  width: 235px;
+  height: 60px;
+  border-radius: 40px;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-size: 27px;
+  position: relative;
+}
+.landing .container .text-info button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 3px; /* سمك البوردر */
+  border-radius: inherit;
+  background: linear-gradient(45deg, #B6D427, #FECEA7);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.landing .image {
+  position: relative;
+}
+.landing .image img{
+  width: 550px;
+  position: absolute;
+  top: -50px;
+  right: -200px;
+}
+.landing .bolit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  gap: 20px;
+}
+.landing .bolit div{
+  width: 25px;
+  height: 25px;
+  background-color: #D9D9D9;
+  border-radius: 50%;
+}
+.landing .bolit div:nth-child(3) {
+  background-color: #707654;
+}
+/* ====================================== End Landing =============================== */
+
+/* ====================================== Start Mugs =============================== */
+.mugs {
+  padding-top: 100px;
+  padding-bottom: 80px;
+}
+.mugs .container .title h2 {
+  text-align: center;
+  line-height: 1.7;
+  color: #707654;
+  font-size: 33px;
+}
+.mugs .container .title h2 span {
+  color: var(--brown-color);
+}
+.mugs .container .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  margin-top: 70px;
+  gap: 40px;
+}
+.mugs .container .cards .card {
+  height: 450px;
+  background-color: #F4EBE0;
+  padding: 40px;
+  position: relative;
+  z-index: 4444;
+}
+.mugs .container .cards .card:nth-child(2) {
+  background-color: #F0ECEB;
+}
+.mugs .container .cards .card:nth-child(3) {
+  background-color: #EDE1D4;
+}
+
+.mugs .container .cards .card::after {
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: 190px;
+  background-color: #B69580;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  opacity: 12%;
+}
+.mugs .container .cards .card:nth-child(3)::after {
+  background-color: #F4EBE0;
+  opacity: 100%;
+}
+.mugs .container .cards .card span ul {
+  list-style-type: circle;
+}
+.mugs .container .cards .card img {
+  height: 250px;
+  margin-top: 70px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.mugs .container .cards .card .image {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mugs .container .cards .card img {
+  margin-left: 40px;
+  height: 246.81px;
+}
+/* ====================================== End Mugs =============================== */
+
+/* ====================================== Start Features =============================== */
+.features {
+  padding-bottom: 80px;
+}
+.features .container .title h2 {
+  text-align: center;
+  color: #874132;
+  font-size: 33px;
+}
+.features .container .feats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+.features .container .feats .feat img {
+  height: 85px;
+}
+/* ====================================== End Features =============================== */
+.mug-shot .container .title h2{
+  text-align: center;
+  color: #707654;
+  font-size: 33px;
+}
+.mug-shot .container .mugs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+/* ====================================== End Mug-Shot =============================== */
+
+/* ====================================== Start Made =============================== */
+.made {
+  padding-bottom: 80px;
+}
+.made .container .title h2 {
+  text-align: center;
+  color: #874132;
+  font-size: 33px;
+
+}
+.made .container .info {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  text-align: center;
+  margin-top: 40px;
+  gap: 40px;
+}
+.made .container .info .box {
+  background-color: #B59580;
+  height: 520px;
+  padding: 50px 30px;
+  border-radius: 20px;
+}
+.made .container .info .image img {
+  width: 200px;
+}
+.made .container .info .text {
+  color: white;
+  margin-top: 50px;
+}
+.made .container .info .text h3 {
+  font-size: 18px;
+}
+.made .container .info .text p {
+  font-size: 15px;
+  text-align: left;
+  margin-top: 40px;
+  line-height: 1.6;
+}
+.made .container .info .box:nth-child(2){
+  background-color: #F3E9DF;
+}
+.made .container .info .box:nth-child(2) h3{
+  color: #B59580;
+}
+.made .container .info .box:nth-child(2) p{
+  color: #8C9073;
+}
+.made .container .info .box:nth-child(3){
+  background-color: #707654;
+}
+/* ====================================== End Made =============================== */
+
+/* ====================================== Start Qoute =============================== */
+.qoute {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.qoute .container .title h2 {
+  text-align: center;
+  color: #874132;
+  font-size: 33px;
+  line-height: 1.6;
+}
+.qoute .container .title h2 span {
+  color: #707654;
+}
+.qoute img {
+  height: 485.7px;
+  margin-top: 20px;
+} 
+/* ====================================== End Qoute =============================== */
+
+/* ====================================== Start Final =============================== */
+.final {
+  background-color: #BFA490;
+  padding: 50px 90px;
+}
+.final {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 150px;
+}
+.final .about h3,
+.final .about ul li a {
+  color: white;
+}
+.final .about h3 {
+  font-size: 30px;
+  letter-spacing: 4px;
+}
+.final .about ul {
+  margin-top: 30px;
+}
+.final .about ul li{
+  margin-top: 25px;
+}
+.final .about ul li a {
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+.final .find h3 {
+  font-size: 30px;
+  color: white;
+}
+.final .find img {
+  margin-top: 50px;
+  width: 300;
+}
+.final .subscribe {
+  color: white;
+}
+.final .subscribe h3 {
+  font-size: 25px;
+  word-spacing: 2px;
+  font-weight: 600;
+}
+.final .subscribe p {
+  margin-top: 15px;
+  word-spacing: 2px;
+  font-size: 20px;
+}
+.final .subscribe input {
+  margin-top: 50px;
+  width: 100%;
+  padding: 15px 20px;
+  background-color: transparent;
+  border: 2px solid white;
+  outline: none;
+  border-radius: 10px;
+  caret-color: white;
+}
+.final .subscribe input::placeholder {
+  color: white;
+}
+.final .subscribe button {
+  margin-top: 40px;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 10px;
+  background: linear-gradient(to right, #856340, #F17900, #BB6E20);
+  color: white;
+  cursor: pointer;
+}
+/* ====================================== End Final =============================== */
+
+/* ====================================== Start Footer =============================== */
+footer {
+  padding: 20px 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #BFA490;
+  border-top: 1px solid black;
+}
+footer p {
+  color: white;
+  font-size: 26px;
+  word-spacing: 3px;
+}
+footer .contact a{
+  color: white;
+  font-size: 27px;
+}
+footer .contact a:not(:last-child){
+  margin-right: 40px;
+}
+/* ====================================== End Footer =============================== */
